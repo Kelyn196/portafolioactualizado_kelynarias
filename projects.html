@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio</title>
+  <link rel="stylesheet" href="styles/main.less">
+</head>
+
+<body>
+
+  {{>header}}
+  <main id="inicio">
+    <section id="about">
+      <h2>Biografía </h2>
+      <img src="img/perfil1.jpeg" alt="Foto perfil" class="foto-perfil">
+      <p>
+        Mi nombre es Kelyn Leonela Rodríguez Arias y nací el 29 de mayo de 2004.
+        Actualmente soy estudiante de Ingeniería en Ciencias de la Computación en la Universidad Católica de Honduras
+        “Nuestra Señora Reina de la Paz”,
+        donde me especializo en el desarrollo de soluciones tecnológicas y aprendizaje de nuevas herramientas
+        digitales.Desde que comencé mi formación académica,
+        me ha atraído el mundo de la programación y el desarrollo web, especialmente la creación de portales y
+        aplicaciones que faciliten la interacción
+        de las personas con la tecnología. Durante mi trayectoria, he adquirido conocimientos básicos en HTML, CSS,
+        JavaScript, y otras tecnologías que me permiten diseñar interfaces atractivas,
+        funcionales y accesibles.
+      </p>
+      <p>
+        Actualmente curso la asignatura Desarrollo de Portales Web II, en la que estoy desarrollando este portafolio
+        para presentar mis proyectos,
+        prácticas y avances en el ámbito del desarrollo web. Mi objetivo es seguir perfeccionando mis habilidades y
+        contribuir al mundo digital mediante
+        proyectos innovadores que integren diseño, funcionalidad y experiencia del usuario.Más allá de mis estudios, me
+        interesa aprender constantemente
+        sobre nuevas tendencias en tecnología y programación, buscando siempre crecer como profesional
+        y aportar soluciones creativas a problemas reales mediante la computación.
+      </p>
+    </section>
+    <section id="projects">
+      <h2>Proyectos</h2>
+    </section>
+    <section id="contact">
+      <h2>Contacto</h2>
+      <p>
+         Para contactarme puede escribir al 9781-2270 o al correo electrónico kleonelaarias@gmail.com, con gusto
+          se le atenderá.
+      </p>
+      <p>
+        De igual manera puede llenar el formulario que aparece acontinuación.
+      </p>
+      <div>
+        <form action="index.html" method="get">
+          <div class="field">
+            <label for="txtNombre">Nombre Completo</label>
+            <input type="text" placeholder="Ingrese su nombre y apellido" name="txtNombre" id="txtNombre" />
+          </div>
+          <div class="field">
+            <label for="txtEmail">Correo Electrónico</label>
+            <input type="email" placeholder="correo@gmail.com" name="txtEmail" id="txtEmail" />
+          </div>
+          <div class="field">
+            <label for="txtComment">Deja tu comentario</label><br />
+            <textarea id="txtComment" name="txtCommentario" placeholder="Cualquier duda escribir aqui."></textarea>
+          </div>
+          <div class="field-actions">
+            <button type="submit" name="btnEnviar" id="btnEnviar">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>2026 Kelyn Arias - Portafolio Web</p>
+  </footer>
+</body>
+
+</html>
